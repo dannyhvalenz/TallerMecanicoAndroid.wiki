@@ -1,7 +1,7 @@
 ### Proyecto
 - [Avance](https://github.com/dannyhvalenz/TallerMecanicoAndroid/wiki/Avance)
 - [Roles](https://github.com/dannyhvalenz/TallerMecanicoAndroid/wiki/Roles)
-- [Problematica]()
+- [Problematica](https://github.com/dannyhvalenz/TallerMecanicoAndroid/wiki/Problematica)
 - [Justificación]()
 
 ### [Casos de Uso]()
