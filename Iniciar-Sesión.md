@@ -15,7 +15,7 @@
 
 ## Diagrama de Robustez
 
-![Robustez - Iniciar Sesion](https://github.com/MacNebur/ServicioMecanico/blob/master/documentacion/diagramas/robustez/Robustez%20-%20Iniciar%20Sesion.jpeg)
+![Robustez - Iniciar Sesion](https://github.com/dannyhvalenz/TallerMecanicoAndroid/blob/master/Documentacion/Diagramas/Robustez/Robustez%20-%20Iniciar%20Sesion.jpg)
 
 
 ## Diagrama de Secuencia
