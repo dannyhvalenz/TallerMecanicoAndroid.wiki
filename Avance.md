@@ -7,7 +7,7 @@ Este es el avance que ha tenido cada integrante del equipo
 | Actualizar Cliente            | ✔️           | ✔️        |           |                | Daniela   |
 | Eliminar Cliente              | ✔️           | ✔️        |           |                | Daniela   |
 | Consultar Cliente             | ✔️           | ✔️        |           |                | Ruben     |
-| Visualizar Cliente            | ✔️           | ✔️        |           |                | Ruben     |
+| Visualizar Clientes            | ✔️           | ✔️        |           |                | Ruben     |
 | Buscar Cliente                | ✔️           | ✔️        |           |                | Ruben     |
 | Agregar Auto                  | ✔️           | ✔️        |           |                | Ruben     |
 | Actualizar Auto               | ✔️           | ✔️        |           |                | Luis      |
