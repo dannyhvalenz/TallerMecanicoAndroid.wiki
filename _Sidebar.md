@@ -2,7 +2,7 @@
 - [Avance](https://github.com/dannyhvalenz/TallerMecanicoAndroid/wiki/Avance)
 - [Roles](https://github.com/dannyhvalenz/TallerMecanicoAndroid/wiki/Roles)
 - [Problematica](https://github.com/dannyhvalenz/TallerMecanicoAndroid/wiki/Problematica)
-- [Justificación]()
+- [Justificación](https://github.com/dannyhvalenz/TallerMecanicoAndroid/wiki/Justificacion)
 
 ### [Casos de Uso]()
 - [01 - Iniciar Sesión]()
