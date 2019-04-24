@@ -5,10 +5,10 @@
 - [Justificación](https://github.com/dannyhvalenz/TallerMecanicoAndroid/wiki/Justificacion)
 
 ### [Casos de Uso]()
-- [01 - Iniciar Sesión](https://github.com/dannyhvalenz/TallerMecanicoAndroid/wiki/01---Iniciar-Sesion)
+- [01 - Iniciar Sesión](https://github.com/dannyhvalenz/TallerMecanicoAndroid/wiki/Iniciar-Sesi%C3%B3n)
 - [02 - Agregar Cliente](https://github.com/dannyhvalenz/TallerMecanicoAndroid/wiki/Agregar-Cliente)
-- [03 - Actualizar Cliente]()
-- [04 - Eliminar Cliente]()
+- [03 - Actualizar Cliente](https://github.com/dannyhvalenz/TallerMecanicoAndroid/wiki/Actualizar-Cliente)
+- [04 - Eliminar Cliente](https://github.com/dannyhvalenz/TallerMecanicoAndroid/wiki/Eliminar-Cliente)
 - [05 - Consultar Cliente]()
 - [06 - Visualizar Clientes]()
 - [07 - Buscar Cliente]()
