@@ -15,8 +15,8 @@
 
 ## Diagrama de Robustez
 
-![Robustez - Actualizar Cliente](https://github.com/MacNebur/ServicioMecanico/blob/master/documentacion/diagramas/robustez/Robustez%20-%20Actualizar%20cliente.jpg)
+![Robustez - Actualizar Cliente](https://github.com/dannyhvalenz/TallerMecanicoAndroid/blob/master/Documentacion/Diagramas/Robustez/Robustez%20-%20Actualizar%20cliente.png)
 
 ## Diagrama de secuencia
 
-![Secuencia - ]()
+![Secuencia - Actualizar Cliente](https://github.com/dannyhvalenz/TallerMecanicoAndroid/blob/master/Documentacion/Diagramas/Secuencia/Secuencia%20-%20Actualizar%20cliente.png)
