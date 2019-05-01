@@ -15,8 +15,8 @@
 
 ## Diagrama de Robustez
 
-![Robustez - Eliminar Cliente](https://github.com/MacNebur/ServicioMecanico/blob/master/documentacion/diagramas/robustez/Robustez%20-%20Eliminar%20cliente.jpg)
+![Robustez - Eliminar Cliente](https://github.com/dannyhvalenz/TallerMecanicoAndroid/blob/master/Documentacion/Diagramas/Robustez/Robustez%20-%20Eliminar%20Cliente.png)
 
 ## Diagrama de secuencia
 
-![Secuencia - ]()
+![Secuencia - Eliminar Cliente](https://github.com/dannyhvalenz/TallerMecanicoAndroid/blob/master/Documentacion/Diagramas/Secuencia/Secuencia%20-%20Eliminar%20Cliente.png)
