@@ -15,6 +15,8 @@
 
 ## Diagrama de Robustez
 
-![Robustez - Agregar Automovil]()
+![Robustez - Agregar Automovil](https://github.com/dannyhvalenz/TallerMecanicoAndroid/blob/master/Documentacion/Diagramas/Robustez/Robustez%20-%20Agregar%20Automovil.png)
 
 ## Diagrama de Secuencia
+
+![Secuencia - Agregar Automovil](https://github.com/dannyhvalenz/TallerMecanicoAndroid/blob/master/Documentacion/Diagramas/Secuencia/Secuencia%20-%20Agregar%20Automovil.png)
