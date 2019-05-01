@@ -15,6 +15,8 @@
 
 ## Diagrama de Robustez
 
-![Robustez - Consultar Cliente]()
+![Robustez - Consultar Cliente](https://github.com/dannyhvalenz/TallerMecanicoAndroid/blob/master/Documentacion/Diagramas/Robustez/Robustez%20-%20Consultar%20Cliente.png)
 
 ## Diagrama de Secuencia
+
+![Secuencia - Consultar Cliente](https://github.com/dannyhvalenz/TallerMecanicoAndroid/blob/master/Documentacion/Diagramas/Secuencia/Secuencia%20-%20Consultar%20Cliente.png)
