@@ -15,7 +15,9 @@
 
 ## Diagrama de Robustez
 
-![Robustez - Iniciar Sesion](https://github.com/dannyhvalenz/TallerMecanicoAndroid/blob/master/Documentacion/Diagramas/Robustez/Robustez%20-%20Iniciar%20Sesion.jpg)
+![Robustez - Iniciar Sesion](https://github.com/dannyhvalenz/TallerMecanicoAndroid/blob/master/Documentacion/Diagramas/Robustez/Robustez%20-%20Iniciar%20Sesion.png)
 
 
 ## Diagrama de Secuencia
+
+![Secuencia - Iniciar Sesion](https://github.com/dannyhvalenz/TallerMecanicoAndroid/blob/master/Documentacion/Diagramas/Secuencia/Secuencia%20-%20Iniciar%20Sesion.png)
