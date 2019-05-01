@@ -15,6 +15,8 @@
 
 ## Diagrama de Robustez
 
-![Robustez - Agregar Cliente](https://github.com/dannyhvalenz/TallerMecanicoAndroid/blob/master/Documentacion/Diagramas/Robustez/Robustez%20-%20Agregar%20cliente.jpg)
+![Robustez - Agregar Cliente](https://github.com/dannyhvalenz/TallerMecanicoAndroid/blob/master/Documentacion/Diagramas/Robustez/Robustez%20-%20Agregar%20cliente.png)
 
 ## Diagrama de Secuencia
+
+![Secuencia - Agregar Cliente](https://github.com/dannyhvalenz/TallerMecanicoAndroid/blob/master/Documentacion/Diagramas/Secuencia/Secuencia%20-%20Agregar%20cliente.png)
